@@ -1,0 +1,257 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Final Project — Portfolio & Optimization</title>
+
+  <!-- Google Font -->
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&display=swap" rel="stylesheet">
+
+  <!-- Font Awesome for icons -->
+  <script src="https://kit.fontawesome.com/6a2b8b6f2d.js" crossorigin="anonymous"></script>
+
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- TOP BAR (contact small) -->
+  <div class="topbar">
+    <div class="container-wide">
+      <div class="top-left">
+        <i class="fas fa-envelope"></i> itisyourdomain@.com
+      </div>
+      <div class="top-right">
+        <i class="fas fa-phone"></i> +91 012-345-6789
+      </div>
+    </div>
+  </div>
+
+  <!-- NAVBAR -->
+  <header class="navbar-wrap">
+    <div class="container-wide nav-inner">
+      <div class="brand">
+        <div class="logo-mark">A</div>
+        <div class="brand-text">ApexPlanet<span class="accent">.</span></div>
+      </div>
+
+      <nav class="nav">
+        <ul class="nav-links" id="navLinks">
+          <li><a href="#home">Home</a></li>
+          <li><a href="#about">About</a></li>
+          <li><a href="#services">Services</a></li>
+          <li><a href="#projects">Projects</a></li>
+          <li><a href="#optimization">Optimization</a></li>
+          <li><a href="#contact">Contact</a></li>
+        </ul>
+      </nav>
+
+      <div class="nav-cta">
+        <button class="btn ghost" id="loginBtn">Login</button>
+        <button class="btn primary" id="mobileMenuBtn" aria-label="Toggle menu"><i class="fas fa-bars"></i></button>
+      </div>
+    </div>
+  </header>
+
+  <!-- HERO -->
+  <section id="home" class="hero">
+    <div class="hero-bg" aria-hidden="true"></div>
+    <div class="container-wide hero-inner">
+      <div class="hero-content">
+        <h1>Best secure investment plan</h1>
+        <p class="lead">Capstone project for ApexPlanet internship.</p>
+        <div class="hero-actions">
+          <a class="btn primary large" href="#projects">Get Started</a>
+          <button class="btn ghost video-play" id="watchBtn"><i class="fas fa-play-circle"></i> Watch video</button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- SERVICES / FEATURES -->
+  <section id="services" class="section services">
+    <div class="container">
+      <h2 class="section-title">Our Services</h2>
+      <div class="features-grid">
+        <div class="feature">
+          <div class="icon"><i class="fas fa-laptop-code"></i></div>
+          <h3>Web Development</h3>
+          <p>Responsive, accessible and modern web pages using HTML/CSS/JS.</p>
+        </div>
+        <div class="feature">
+          <div class="icon"><i class="fas fa-tachometer-alt"></i></div>
+          <h3>Performance</h3>
+          <p>Minify, lazy-load, compress and reduce HTTP requests for fast load times.</p>
+        </div>
+        <div class="feature">
+          <div class="icon"><i class="fas fa-mobile-alt"></i></div>
+          <h3>Responsive Design</h3>
+          <p>Layouts that adapt beautifully across mobile, tablet & desktop.</p>
+        </div>
+        <div class="feature">
+          <div class="icon"><i class="fas fa-cloud-upload-alt"></i></div>
+          <h3>Deployment</h3>
+          <p>Prepare and publish your project with GitHub Pages / hosting best practices.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ABOUT -->
+  <section id="about" class="section about">
+    <div class="container about-grid">
+      <div class="about-card">
+        <h2>About This Capstone</h2>
+        <p>This final project integrates HTML, CSS, and JavaScript skills: responsive layout, performance optimizations, cross-browser testing, and a polished UI fit for your internship showcase.</p>
+        <ul>
+          <li>Integrate real-world features</li>
+          <li>Optimize for performance</li>
+          <li>Ensure cross-browser compatibility</li>
+        </ul>
+      </div>
+      <div class="about-image">
+        <img src="https://via.placeholder.com/550x360?text=Capstone+Project" alt="Capstone image" loading="lazy">
+      </div>
+    </div>
+  </section>
+
+  <!-- PROJECTS -->
+  <section id="projects" class="section projects">
+    <div class="container">
+      <h2 class="section-title">Projects</h2>
+
+      <div class="projects-controls">
+        <input id="searchProject" placeholder="Search projects..." aria-label="Search" />
+        <div class="filters">
+          <button data-filter="all" class="filter active">All</button>
+          <button data-filter="web" class="filter">Web</button>
+          <button data-filter="design" class="filter">Design</button>
+          <button data-filter="ecom" class="filter">E-commerce</button>
+        </div>
+      </div>
+
+      <div class="projects-grid" id="projectsGrid">
+        <!-- project cards -->
+        <article class="project-card" data-cat="web">
+          <img data-src="https://via.placeholder.com/600x380?text=Project+1" alt="Project 1" class="lazy">
+          <div class="card-body">
+            <h3>Landing Page</h3>
+            <p>Responsive landing with hero and CTA.</p>
+            <div class="card-actions">
+              <button class="btn ghost viewBtn">View</button>
+              <button class="btn primary addLive">Live</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="project-card" data-cat="ecom">
+          <img data-src="https://via.placeholder.com/600x380?text=E-Commerce" alt="E-Commerce" class="lazy">
+          <div class="card-body">
+            <h3>Mini E-Shop</h3>
+            <p>Product listing + cart demo.</p>
+            <div class="card-actions">
+              <button class="btn ghost viewBtn">View</button>
+              <button class="btn primary addLive">Live</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="project-card" data-cat="design">
+          <img data-src="https://via.placeholder.com/600x380?text=Brand+Design" alt="Design" class="lazy">
+          <div class="card-body">
+            <h3>Brand UI</h3>
+            <p>Design system and stylesheet examples.</p>
+            <div class="card-actions">
+              <button class="btn ghost viewBtn">View</button>
+              <button class="btn primary addLive">Live</button>
+            </div>
+          </div>
+        </article>
+
+        <!-- Add more cards as needed -->
+      </div>
+    </div>
+  </section>
+
+  <!-- Optimization -->
+  <section id="optimization" class="section optimization">
+    <div class="container">
+      <h2 class="section-title">Optimize for Performance</h2>
+      <div class="opt-grid">
+        <div class="opt-card">
+          <h3>Run Optimization</h3>
+          <p>Click the button to simulate an optimization audit and receive actionable tips.</p>
+          <button id="optimizeBtn" class="btn primary large">Run Audit</button>
+        </div>
+        <div class="opt-card">
+          <h3>Audit Results</h3>
+          <div id="optResult" class="opt-result">No audit run yet.</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CONTACT -->
+  <section id="contact" class="section contact-section">
+    <div class="container contact-grid">
+      <div class="contact-form card">
+        <h2>Contact</h2>
+        <form id="contactForm" novalidate>
+          <label>
+            Name
+            <input type="text" id="cname" required placeholder="Your name">
+          </label>
+          <label>
+            Email
+            <input type="email" id="cemail" required placeholder="you@example.com">
+          </label>
+          <label>
+            Message
+            <textarea id="cmsg" rows="5" required placeholder="Write your message"></textarea>
+          </label>
+          <div class="form-actions">
+            <button type="submit" class="btn primary">Send Message</button>
+            <button type="reset" class="btn ghost">Reset</button>
+          </div>
+          <div id="formMsg" class="form-msg" aria-live="polite"></div>
+        </form>
+      </div>
+
+      <div class="contact-info card">
+        <h3>Contact Info</h3>
+        <p><i class="fas fa-map-marker-alt"></i> 123 Developer Lane, City</p>
+        <p><i class="fas fa-phone"></i> +91 012-345-6789   ,              itisyourdomain@.com</p>
+        <div class="socials">
+          <a href="#" aria-label="github"><i class="fab fa-github"></i></a>
+          <a href="#" aria-label="linkedin"><i class="fab fa-linkedin"></i></a>
+          <a href="#" aria-label="twitter"><i class="fab fa-twitter"></i></a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div>© 2025 ApexPlanet — Final Project</div>
+        <div>Built by using HTML, CSS, JavaScript</div>
+      </div>
+    </div>
+  </footer>
+
+  <!-- PROJECT VIEW MODAL -->
+  <div id="projectModal" class="modal" aria-hidden="true">
+    <div class="modal-content">
+      <button class="modal-close" id="modalClose">&times;</button>
+      <img id="modalImg" src="" alt="Project preview">
+      <div id="modalMeta">
+        <h3 id="modalTitle"></h3>
+        <p id="modalDesc"></p>
+      </div>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
